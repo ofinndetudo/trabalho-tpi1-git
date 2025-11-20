@@ -15,7 +15,7 @@ Cria a pasta oculta .git, que controla as versões.
 Mostra a versão instalada do Git.
 
 
-📌git clone [https://github.com/usuario/repositorio.git](https://github.com/ofinndetudo/trabalho-tpi1-git)
+📌git clone https://github.com/ofinndetudo/trabalho-tpi1-git
 
 Baixa (clona) um repositório remoto para sua máquina.
 Copia todos os arquivos + histórico de commits.
